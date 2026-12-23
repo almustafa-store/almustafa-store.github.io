@@ -32,6 +32,8 @@ jobs:
           echo "Using $INDEX"
           cp -a "$(dirname "$INDEX")"/. _site/
           rm -rf _site/__MACOSX
+          mkdir -p _site/noor-kids
+          cp -a noor-kids/. _site/noor-kids/
           ls -la _site
       - name: Setup Pages
         uses: actions/configure-pages@v5
