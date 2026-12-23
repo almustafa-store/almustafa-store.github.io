@@ -1,4 +1,4 @@
-const CACHE = 'noor-kids-v5'
+const CACHE = 'noor-kids-v6'
 const BASE = new URL('./', self.location.href).pathname
 const ASSETS = [BASE, `${BASE}manifest.webmanifest`, `${BASE}icon.svg`, `${BASE}icon-192.png`, `${BASE}icon-512.png`]
 
