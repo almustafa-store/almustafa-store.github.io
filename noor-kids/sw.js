@@ -1,6 +1,6 @@
-const CACHE = 'noor-kids-v3'
+const CACHE = 'noor-kids-v5'
 const BASE = new URL('./', self.location.href).pathname
-const ASSETS = [BASE, `${BASE}manifest.webmanifest`, `${BASE}icon.svg`]
+const ASSETS = [BASE, `${BASE}manifest.webmanifest`, `${BASE}icon.svg`, `${BASE}icon-192.png`, `${BASE}icon-512.png`]
 
 self.addEventListener('install', (event) => {
   event.waitUntil(caches.open(CACHE).then((cache) => cache.addAll(ASSETS)))
